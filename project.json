@@ -6,37 +6,29 @@
     "en": "Spatial disparities in education and employment in Cameroon"
   },
   "summary": {
-    "fr": "Analyse spatiale des inégalités d'éducation et d'emploi entre les départements du Cameroun.",
+    "fr": "Les inégalités d'éducation et d'emploi présentent une structure spatiale significative mais faible entre les départements du Cameroun.",
     "en": "Spatial analysis of education and employment inequalities across Cameroon's divisions."
   },
   "description": {
     "fr": [
-      "Les inégalités d'éducation et d'emploi au Cameroun ont-elles une organisation spatiale ? L'article les étudie à l'échelle des départements avec l'indice de Gini spatial, les statistiques de Moran et les indicateurs locaux d'association spatiale (LISA).",
-      "Elles présentent une structuration territoriale significative, faible et non aléatoire. La scolarisation est associée négativement à l'informalité et au travail des enfants, avec des relations qui varient fortement d'un territoire à l'autre."
+      "Cet article analyse la structure spatiale des inégalités d'éducation et d'emploi à l'échelle des départements du Cameroun. Il porte sur des indicateurs de scolarisation, d'achèvement du primaire et de parité, ainsi que sur l'informalité, le travail des enfants et les salaires. Il mobilise l'indice de Gini spatial, les statistiques de Moran et les indicateurs locaux d'association spatiale (LISA), dans leurs versions univariée et bivariée.",
+      "Les inégalités sont faibles mais structurées dans l'espace, avec des groupes de départements voisins qui cumulent des niveaux élevés ou faibles. La scolarisation est associée négativement à l'informalité et au travail des enfants. L'intensité de ces relations varie fortement selon les territoires, ce qui plaide pour un ciblage spatial des politiques d'éducation et d'emploi."
     ],
     "en": [
       "Do education and employment inequalities in Cameroon have a spatial structure? The article studies them at division level with the spatial Gini index, Moran statistics and local indicators of spatial association (LISA).",
       "They show a significant, weak and non-random territorial structure. Schooling is negatively associated with informality and child labour, with relationships that vary strongly from one area to another."
     ]
   },
-  "methods": [
-    "Spatial Gini",
-    "Moran's I",
-    "LISA"
-  ],
+  "methods": ["Spatial Gini", "Moran's I", "LISA"],
   "tools": [],
   "date": "2026",
-  "authors": [
-    "YOUMBI BILLONG Joël"
-  ],
+  "authors": ["YOUMBI BILLONG Joël"],
   "role": {
     "fr": "Auteur de l'article.",
     "en": "Author of the article."
   },
   "languages": {
-    "report": [
-      "fr"
-    ],
+    "report": ["fr"],
     "app": []
   },
   "links": {
